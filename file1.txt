@@ -1,1 +1,5 @@
-hello ini adalah pelajaran git
+hello ini adalah pelajaran git  
+ini adalah baris kedua perubahan
+
+
+ini adalah yang baru
